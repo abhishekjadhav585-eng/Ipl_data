@@ -1,0 +1,6 @@
+match_id,match_date,venue_city,home_team_id,away_team_id,winner_team_id
+M101,2026-04-02,Mumbai,T01,T02,T01
+M102,2026-04-04,Bengaluru,T03,T04,T04
+M103,2026-04-06,Jaipur,T05,T01,T05
+M104,2026-04-08,Chennai,T02,T03,T02
+M105,2026-04-10,Kolkata,T04,T05,T04

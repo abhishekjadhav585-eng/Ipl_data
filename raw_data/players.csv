@@ -1,0 +1,8 @@
+player_id,player_name,team_id,role,batting_hand
+PL01,Rohit Sharma,T01,Batter,Right
+PL02,Jasprit Bumrah,T01,Bowler,Right
+PL03,Ruturaj Gaikwad,T02,Batter,Right
+PL04,Ravindra Jadeja,T02,All-Rounder,Left
+PL05,Virat Kohli,T03,Batter,Right
+PL06,Sunil Narine,T04,All-Rounder,Left
+PL07,Sanju Samson,T05,Wicketkeeper,Right
